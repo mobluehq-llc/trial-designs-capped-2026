@@ -1,9 +1,20 @@
 {
-  "title": "Two-stage single-arm trial designs under a sample-size cap (86 challenges)",
+  "title": "Two-stage single-arm trial designs under a sample-size cap (88 challenges)",
   "upload_type": "dataset",
-  "version": "v1.0",
-  "description": "<p>Two-stage designs for 86 single-arm phase II trial challenges with a binary outcome. Each has a lower expected number of patients under the null than every published design we could check against the same rules and a cap at the size of Simon's optimal or minimax design. They are not a new method and no design is claimed optimal; caveats are in the README. They were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. A standard-library Python checker that recomputes every value exactly is included.</p>",
-  "creators": [{"name": "Faust, Adam", "affiliation": "MOBLUEHQ, Inc."}],
+  "version": "v1.1",
+  "description": "<p>Two-stage designs for 88 single-arm phase II trial challenges with a binary outcome. Each has a lower expected number of patients under the null than every published design we could check against the same rules and a cap at the size of Simon's optimal or minimax design. They are not a new method and no design is claimed optimal; caveats are in the README. The designs of version 1.0 were found with AL, the automated learning software developed by MOBLUEHQ, using stock solvers. Version 1.1 adds one design for two challenges. A standard-library Python checker that recomputes every value exactly is included.</p>",
+  "creators": [
+    {
+      "name": "Faust, Adam",
+      "affiliation": "MOBLUEHQ, Inc."
+    }
+  ],
   "license": "cc-by-4.0",
-  "keywords": ["clinical trials", "phase II", "two-stage design", "adaptive design", "Simon design"]
+  "keywords": [
+    "clinical trials",
+    "phase II",
+    "two-stage design",
+    "adaptive design",
+    "Simon design"
+  ]
 }

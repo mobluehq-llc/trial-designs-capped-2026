@@ -7006,6 +7006,126 @@
    "margin_4dp": "4.7097",
    "alpha_4dp": "0.0500",
    "power_4dp": "0.9000"
+  },
+  {
+   "challenge": "open-cap-simon/unrestricted/p0=0.2,d=0.2,pw=0.8",
+   "cell": "p0=0.2,d=0.2,pw=0.8",
+   "cap_name": "simon",
+   "cap": 43,
+   "track": "unrestricted",
+   "reference": {
+    "design": "shan_2016_adaptive",
+    "ess0": "20.4765",
+    "ess0_4dp": "20.4765",
+    "basis": "Shan, Wilding, Hutson, Gerstenberger (2016), Table 3, optimal adaptive design, maximum N 37; value as on the board"
+   },
+   "design": {
+    "n1": 14,
+    "n_by_x1": [
+     14,
+     14,
+     14,
+     14,
+     28,
+     41,
+     41,
+     43,
+     42,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "c_by_x1": [
+     "inf",
+     "inf",
+     "inf",
+     "inf",
+     8,
+     12,
+     12,
+     13,
+     12,
+     "-inf",
+     "-inf",
+     "-inf",
+     "-inf",
+     "-inf",
+     "-inf"
+    ]
+   },
+   "exact": {
+    "alpha": "11368419831428866390564075129/227373675443232059478759765625",
+    "power": "181915486717559949094574467072/227373675443232059478759765625",
+    "en0": "121602693822/6103515625",
+    "max_n": 43
+   },
+   "en0_4dp": "19.9234",
+   "margin_4dp": "0.5531",
+   "alpha_4dp": "0.0500",
+   "power_4dp": "0.8001"
+  },
+  {
+   "challenge": "open-cap-simon/monotone_ce/p0=0.2,d=0.2,pw=0.8",
+   "cell": "p0=0.2,d=0.2,pw=0.8",
+   "cap_name": "simon",
+   "cap": 43,
+   "track": "monotone_ce",
+   "reference": {
+    "design": "shan_2016_adaptive",
+    "ess0": "20.4765",
+    "ess0_4dp": "20.4765",
+    "basis": "Shan, Wilding, Hutson, Gerstenberger (2016), Table 3, optimal adaptive design, maximum N 37; value as on the board"
+   },
+   "design": {
+    "n1": 14,
+    "n_by_x1": [
+     14,
+     14,
+     14,
+     14,
+     28,
+     41,
+     41,
+     43,
+     42,
+     14,
+     14,
+     14,
+     14,
+     14,
+     14
+    ],
+    "c_by_x1": [
+     "inf",
+     "inf",
+     "inf",
+     "inf",
+     8,
+     12,
+     12,
+     13,
+     12,
+     "-inf",
+     "-inf",
+     "-inf",
+     "-inf",
+     "-inf",
+     "-inf"
+    ]
+   },
+   "exact": {
+    "alpha": "11368419831428866390564075129/227373675443232059478759765625",
+    "power": "181915486717559949094574467072/227373675443232059478759765625",
+    "en0": "121602693822/6103515625",
+    "max_n": 43
+   },
+   "en0_4dp": "19.9234",
+   "margin_4dp": "0.5531",
+   "alpha_4dp": "0.0500",
+   "power_4dp": "0.8001"
   }
  ]
 }

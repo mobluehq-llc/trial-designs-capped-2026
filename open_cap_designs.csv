@@ -85,3 +85,5 @@ challenge,cap_name,cap,track,reference_design,reference_ess0,our_en0,margin,alph
 "open-cap-minimax/unrestricted/p0=0.7,d=0.15,pw=0.9",minimax,68,unrestricted,simon_minimax,48.5244,43.8105,4.7139,0.0500,0.9000,27,68
 "open-cap-minimax/monotone_ce/p0=0.7,d=0.15,pw=0.9",minimax,68,monotone_ce,simon_minimax,48.5244,43.8105,4.7139,0.0500,0.9000,27,68
 "open-cap-minimax/nonincreasing_n2/p0=0.7,d=0.15,pw=0.9",minimax,68,nonincreasing_n2,simon_minimax,48.5244,43.8147,4.7097,0.0500,0.9000,27,68
+"open-cap-simon/unrestricted/p0=0.2,d=0.2,pw=0.8",simon,43,unrestricted,shan_2016_adaptive,20.4765,19.9234,0.5531,0.0500,0.8001,14,43
+"open-cap-simon/monotone_ce/p0=0.2,d=0.2,pw=0.8",simon,43,monotone_ce,shan_2016_adaptive,20.4765,19.9234,0.5531,0.0500,0.8001,14,43
